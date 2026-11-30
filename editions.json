@@ -1,7 +1,69 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-11-26T18:07:25+00:00",
+  "updated_at": "2026-11-30T20:48:41+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 137/2026",
+      "datum_objave": "2026-11-27",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-137-1713.md",
+          "naslov": "Uredba o uplati u državni proračun i načinu utvrđivanja raspodjele uplaćenih prihoda javnih ustanova nacionalnih parkova i parkova prirode",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1713",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1714.md",
+          "naslov": "Odluka o izmjeni i dopuni Odluke o izdavanju dozvole za istraživanje i eksploataciju ugljikovodika na kopnu u istražnom prostoru ugljikovodika »SA-11/SA-12«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1714",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1715.md",
+          "naslov": "Odluka o izmjeni i dopuni Odluke o izdavanju dozvole za istraživanje i eksploataciju ugljikovodika na kopnu u istražnom prostoru ugljikovodika »SA-08/SA-09«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1715",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1716.md",
+          "naslov": "Odluka o izmjeni i dopuni Odluke o izdavanju dozvole za istraživanje i eksploataciju ugljikovodika na kopnu u istražnom prostoru ugljikovodika »DR-02/1«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1716",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1717.md",
+          "naslov": "Pravilnik o mjerilima i načinu korištenja nenamjenskih donacija i vlastitih prihoda proračunskih korisnika iz nadležnosti Ministarstva zaštite okoliša i zelene tranzicije",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1717",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1718.md",
+          "naslov": "Pravilnik o nostrifikaciji projekata",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1718",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1719.md",
+          "naslov": "Pravilnik o provedbi Programa potpore za ulaganja u skladišne kapacitete za žitarice i/ili uljarice",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1719",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-137-1720.md",
+          "naslov": "Dopuna Popisa droga, psihotropnih tvari i biljaka iz kojih se može dobiti droga te tvari koje se mogu uporabiti za izradu droga",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/137/1720",
+          "added_at": "2026-11-30T20:48:41+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 136/2026",
       "datum_objave": "2026-11-25",
