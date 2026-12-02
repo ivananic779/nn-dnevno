@@ -1,7 +1,55 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-11-30T20:48:41+00:00",
+  "updated_at": "2026-12-02T05:22:35+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 138/2026",
+      "datum_objave": "2026-11-30",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-138-1721.md",
+          "naslov": "Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/138/1721",
+          "added_at": "2026-12-02T05:22:35+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-138-1722.md",
+          "naslov": "Uredba o izmjeni Uredbe o visini trošarine na energente i električnu energiju",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/138/1722",
+          "added_at": "2026-12-02T05:22:35+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-138-1723.md",
+          "naslov": "Suglasnost za prijenos poslova u vezi s utvrđivanjem i naplatom lokalnih poreza",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/138/1723",
+          "added_at": "2026-12-02T05:22:35+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-138-1724.md",
+          "naslov": "Odluka o stavljanju u službenu uporabu katastarskog operata katastra nekretnina za katastarsku općinu Jasenice",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/138/1724",
+          "added_at": "2026-12-02T05:22:35+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-138-1725.md",
+          "naslov": "Odluka o izmjenama Odluke o osnovama za sklapanje ugovora o provođenju specifične zdravstvene zaštite",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/138/1725",
+          "added_at": "2026-12-02T05:22:35+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-138-1726.md",
+          "naslov": "Odluka o izmjenama Odluke o osnovama za sklapanje ugovora o provođenju zdravstvene zaštite iz obveznog zdravstvenog osiguranja",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/138/1726",
+          "added_at": "2026-12-02T05:22:35+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 137/2026",
       "datum_objave": "2026-11-27",
