@@ -1,7 +1,195 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-02T05:22:35+00:00",
+  "updated_at": "2026-12-03T09:49:30+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 139/2026",
+      "datum_objave": "2026-12-02",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-139-1727.md",
+          "naslov": "Rješenje o razrješenju zamjenika glavnog državnog inspektora Državnog inspektorata",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1727",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1728.md",
+          "naslov": "Rješenje o razrješenju i imenovanju člana Upravnog vijeća Klinike za psihijatriju Sveti Ivan",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1728",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1729.md",
+          "naslov": "Rješenje o razrješenju člana i imenovanju članice Upravnog vijeća Opće bolnice Nova Gradiška",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1729",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1730.md",
+          "naslov": "Pravilnik o provedbi Programa potpore pčelarima za saniranje šteta uzrokovanih pomorom pčelinjih zajednica u 2026. godini",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1730",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1731.md",
+          "naslov": "Odluka o usklađivanju prihodovnog cenzusa za ostvarivanje prava na plaćanje premije dopunskoga zdravstvenog osiguranja u 2027. godini",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1731",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1732.md",
+          "naslov": "Odluka o utvrđivanju Dodatne liste ortopedskih i drugih pomagala Hrvatskog zavoda za zdravstveno osiguranje",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1732",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1733.md",
+          "naslov": "Odluka o izmjenama i dopunama Odluke o utvrđivanju Osnovne liste ortopedskih i drugih pomagala Hrvatskog zavoda za zdravstveno osiguranje",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1733",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1734.md",
+          "naslov": "Odluka o izmjenama Odluke o financijskim izvještajima kreditnih unija",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1734",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1735.md",
+          "naslov": "Odluka o izmjenama i dopunama Odluke o nadzornim izvještajima kreditnih unija",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1735",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1736.md",
+          "naslov": "Odluka o imenovanju sudaca Visokog trgovačkog suda Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1736",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1737.md",
+          "naslov": "Odluka o imenovanju sutkinje Visokog upravnog suda Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1737",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1738.md",
+          "naslov": "Odluka o imenovanju sutkinja Visokog prekršajnog suda Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1738",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1739.md",
+          "naslov": "Odluka o imenovanju sutkinja Visokog prekršajnog suda Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1739",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1740.md",
+          "naslov": "Odluka o imenovanju sutkinje Županijskog suda u Karlovcu - kazneni odjel",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1740",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1741.md",
+          "naslov": "Odluka o imenovanju sutkinje Županijskog suda u Sisku",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1741",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1742.md",
+          "naslov": "Odluka o imenovanju sutkinje Županijskog suda u Zagrebu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1742",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1743.md",
+          "naslov": "Odluka o imenovanju suca Županijskog suda u Zagrebu - građanski odjel",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1743",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1744.md",
+          "naslov": "Odluka o imenovanju sutkinja Županijskog suda u Velikoj Gorici, Građanski odjel",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1744",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1745.md",
+          "naslov": "Odluka o imenovanju suca Općinskog suda u Crikvenici - sjedište suda",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1745",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1746.md",
+          "naslov": "Odluka o imenovanju sudaca Općinskog suda u Đakovu, sjedište suda i sudaca Općinskog suda u Đakovu – Stalna služba u Našicama - Stalna služba u Našicama",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1746",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1747.md",
+          "naslov": "Odluka o imenovanju sutkinja Općinskog suda u Gospiću",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1747",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1748.md",
+          "naslov": "Odluka o imenovanju sudaca Općinskog suda u Metkoviću",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1748",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1749.md",
+          "naslov": "Odluka o imenovanju sutkinje Općinskog suda u Puli – Pola",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1749",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1750.md",
+          "naslov": "Odluka o imenovanju sutkinje Općinskog prekršajnog suda u Splitu, sjedište suda i sutkinje Općinskog prekršajnog suda u Splitu, Stalna služba u Trogiru",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1750",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1751.md",
+          "naslov": "Odluka o imenovanju sutkinje Trgovačkog suda u Osijeku",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1751",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-139-1752.md",
+          "naslov": "Program rada Savjeta za nacionalne manjine za 2027. godinu",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/139/1752",
+          "added_at": "2026-12-03T09:49:30+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 138/2026",
       "datum_objave": "2026-11-30",
