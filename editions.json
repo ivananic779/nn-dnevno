@@ -1,7 +1,139 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-03T09:49:30+00:00",
+  "updated_at": "2026-12-07T21:22:34+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 140/2026",
+      "datum_objave": "2026-12-04",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-140-1753.md",
+          "naslov": "Odluka o sudjelovanju Oružanih snaga Republike Hrvatske u sklopu aktivnosti NATO prednjih kopnenih snaga",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1753",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1754.md",
+          "naslov": "Odluka o sudjelovanju Oružanih snaga Republike Hrvatske u operaciji potpore miru KFOR na Kosovu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1754",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1755.md",
+          "naslov": "Odluka o sudjelovanju Oružanih snaga Republike Hrvatske u operaciji potpore miru »SEA GUARDIAN« u Sredozemlju",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1755",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1756.md",
+          "naslov": "Odluka o sudjelovanju pripadnika Oružanih snaga Republike Hrvatske u aktivnosti Stalne NATO skupine protuminskih snaga 2",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1756",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1757.md",
+          "naslov": "Odluka o prelasku granice Republike Hrvatske oružanih snaga država članica NATO-a i Oružanih snaga Republike Hrvatske angažiranih u okviru NATO modela snaga",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1757",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1758.md",
+          "naslov": "Odluka o upućivanju pripadnika Oružanih snaga Republike Hrvatske na dužnosti u NATO zapovjednoj strukturi, NATO strukturi snaga i drugim nacionalnim (multinacionalnim) zapovjedništvima u operacije, misije i druge aktivnosti u inozemstvu pod vodstvom NATO-a",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1758",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1759.md",
+          "naslov": "Odluka o sudjelovanju pripadnika Oružanih snaga Republike Hrvatske u operaciji Europske unije »EUNAVFOR ASPIDES«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1759",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1760.md",
+          "naslov": "Odluka o sudjelovanju pripadnika Oružanih snaga Republike Hrvatske u operaciji Europske unije »EUNAVFOR ATALANTA«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1760",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1761.md",
+          "naslov": "Odluka o sudjelovanju pripadnika Oružanih snaga Republike Hrvatske u operaciji Europske unije »EUNAVFOR MED IRINI«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1761",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1762.md",
+          "naslov": "Odluka o prelasku granice Republike Hrvatske Oružanih snaga država članica Europske unije i Oružanih snaga Republike Hrvatske angažiranih u okviru kapaciteta za brzo raspoređivanje Europske unije",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1762",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1763.md",
+          "naslov": "Odluka o sudjelovanju pripadnika Oružanih snaga Republike Hrvatske u operacijama potpore miru Ujedinjenih naroda",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1763",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1764.md",
+          "naslov": "Odluka o razrješenju članice i izboru člana Odbora za obranu Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1764",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1765.md",
+          "naslov": "Odluka o razrješenju člana i izboru  članice Odbora za vanjsku politiku Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1765",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1766.md",
+          "naslov": "Odluka o razrješenju zamjenice pučke pravobraniteljice",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1766",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1767.md",
+          "naslov": "Odluka o izboru zamjenice pučke pravobraniteljice",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1767",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1768.md",
+          "naslov": "Pravilnik o kriterijima za određivanje stupnjeva tajnosti podataka Ureda predsjednika Republike Hrvatske",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1768",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1769.md",
+          "naslov": "Odluka o izmjeni i dopunama Odluke o redoslijedu i dinamici zatvaranja odlagališta",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1769",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-140-1770.md",
+          "naslov": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-IIIA-328/2026 od 4. studenoga 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/140/1770",
+          "added_at": "2026-12-07T21:22:34+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 139/2026",
       "datum_objave": "2026-12-02",
