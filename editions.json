@@ -1,7 +1,90 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-07T21:22:34+00:00",
+  "updated_at": "2026-12-08T20:03:28+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 141/2026",
+      "datum_objave": "2026-12-07",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-141-1771.md",
+          "naslov": "Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1771",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1772.md",
+          "naslov": "Uredba o izmjeni Uredbe o visini trošarine na energente i električnu energiju",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1772",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1773.md",
+          "naslov": "Odluka o nastavku potpore projektima od strateškog značaja za Hrvate izvan Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1773",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1774.md",
+          "naslov": "Odluka o proglašenju projekata od strateškog značaja za Hrvate izvan Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1774",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1775.md",
+          "naslov": "Pravilnik o hrani podvrgnutoj ionizirajućem zračenju",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1775",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1776.md",
+          "naslov": "Odluka o stavljanju u službenu uporabu katastarskog operata katastra nekretnina za katastarsku općinu Okrug Novi za 2. zonu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1776",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1777.md",
+          "naslov": "Popis lijekova s utvrđenom iznimno višom od najviše dozvoljene cijene lijeka na veliko u 2026. godini",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1777",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1778.md",
+          "naslov": "Odluka o izmjeni Odluke o visini poreznih stopa godišnjeg poreza na dohodak na području Grada Jastrebarskog",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1778",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1779.md",
+          "naslov": "Odluka o visini poreznih stopa godišnjeg poreza na dohodak na području grada Vinkovci",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1779",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1780.md",
+          "naslov": "Odluka o izmjeni Odluke o visini poreznih stopa godišnjeg poreza na dohodak na području Općine Pićan",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1780",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-141-1781.md",
+          "naslov": "Odluka Ustavnog suda Republike Hrvatske broj: U-III-5073/2023 od 4. studenoga 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/141/1781",
+          "added_at": "2026-12-08T20:03:28+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 140/2026",
       "datum_objave": "2026-12-04",
