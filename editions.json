@@ -1,7 +1,111 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-08T20:03:28+00:00",
+  "updated_at": "2026-12-11T01:02:05+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 142/2026",
+      "datum_objave": "2026-12-09",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-142-1782.md",
+          "naslov": "Zakon o ugostiteljskoj djelatnosti",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1782",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1783.md",
+          "naslov": "Zakon o ovlasti Vlade Republike Hrvatske da uredbama uređuje pojedina pitanja iz djelokruga Hrvatskoga sabora",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1783",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1784.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o trgovačkim društvima",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1784",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1785.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o porezu na dohodak",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1785",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1786.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o porezu na dobit",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1786",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1787.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o porezu na dodanu vrijednost",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1787",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1788.md",
+          "naslov": "Zakon o izmjenama i dopuni Zakona o doprinosima",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1788",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1789.md",
+          "naslov": "Zakon o izmjeni Zakona o obnovi zgrada oštećenih potresom na području Grada Zagreba, Krapinsko-zagorske županije, Zagrebačke županije, Sisačko-moslavačke županije i Karlovačke županije",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1789",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1790.md",
+          "naslov": "Pravilnik o minimalnim tehničkim uvjetima za građevine namijenjene poljoprivrednoj proizvodnji u zatvorenom prostoru",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1790",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1791.md",
+          "naslov": "Odluka o izmjenama i dopunama Odluke o obvezi dostavljanja izvješća o podacima poslovanja s gotovim novcem",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1791",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1792.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o troškovima koji se mogu plaćati iz imovine dobrovoljnog mirovinskog fonda te načinu i sadržaju izračuna pokazatelja ukupnih troškova dobrovoljnog mirovinskog fonda",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1792",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1793.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o postupku naknade štete članovima obveznog mirovinskog fonda i/ili obveznom mirovinskom fondu",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1793",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1794.md",
+          "naslov": "Pravilnik o izmjenama Pravilnika o periodičkom, statističkom i kapitalnom izvještavanju od strane središnjeg depozitorija vrijednosnih papira te izvještavanju od strane središnjeg depozitorija vrijednosnih papira iz druge države članice",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1794",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-142-1795.md",
+          "naslov": "Pravilnik o dopunama Pravilnika o promidžbi, informativnom prospektu i ostalim informacijama za članove obveznih mirovinskih fondova",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1795",
+          "added_at": "2026-12-11T01:02:05+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 141/2026",
       "datum_objave": "2026-12-07",
