@@ -1,7 +1,153 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-11T01:02:05+00:00",
+  "updated_at": "2026-12-15T04:24:52+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 143/2026",
+      "datum_objave": "2026-12-11",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-143-1796.md",
+          "naslov": "Odluka o raspoređivanju sredstava za rad političkih stranaka i nezavisnih zastupnika",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1796",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1797.md",
+          "naslov": "Odluka o donošenju Akcijskog plana za provedbu Nacionalnog plana za suzbijanje seksualnog nasilja i seksualnog uznemiravanja za razdoblje do 2027. godine, za razdoblje do kraja 2027. godine",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1797",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1798.md",
+          "naslov": "Odluka o davanju suglasnosti za osnivanje Slobodne zone Luka Rijeka – Škrljevo",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1798",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1799.md",
+          "naslov": "Odluka o davanju suglasnosti za osnivanje Slobodne zone Zagreb",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1799",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1800.md",
+          "naslov": "Odluka o davanju suglasnosti za osnivanje Slobodne zone luke Ploče",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1800",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1801.md",
+          "naslov": "Odluka o davanju suglasnosti za osnivanje Slobodne zone luke Pula",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1801",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1802.md",
+          "naslov": "Odluka o davanju suglasnosti za osnivanje Slobodne zone luke Rijeka",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1802",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1803.md",
+          "naslov": "Odluka o davanju suglasnosti za osnivanje Slobodne zone luke Split",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1803",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1804.md",
+          "naslov": "Rješenje o imenovanju povjerenika Vlade Republike Hrvatske za obavljanje poslova iz nadležnosti općinskog načelnika Općine Rešetari",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1804",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1805.md",
+          "naslov": "Rješenje o imenovanju glavnog tajnika Ministarstva poljoprivrede, šumarstva i ribarstva",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1805",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1806.md",
+          "naslov": "Rješenje o razrješenju i imenovanju članice Upravnog odbora Fonda za zaštitu okoliša i energetsku učinkovitost",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1806",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1807.md",
+          "naslov": "Pravilnik o izmjeni i dopuni Pravilnika o načinu vođenja evidencije vojnih obveznika i izvršavanju vojne obveze",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1807",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1808.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o mjerilima i postupcima za ocjenu zdravstvene sposobnosti novaka i ročnika",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1808",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1809.md",
+          "naslov": "Pravilnik o izdavanju odobrenja za obavljanje gospodarskog ribolova na moru pridnenom povlačnom mrežom – koćom",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1809",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1810.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o provedbi Programa potpore za proizvođače šećerne repe za razdoblje od 2023. do 2027. godine",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1810",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1811.md",
+          "naslov": "Pravilnik o izmjenama i dopuni Pravilnika o ribolovnim mogućnostima u gospodarskom ribolovu na moru okružujućom mrežom plivaricom – srdelarom",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1811",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1812.md",
+          "naslov": "Odluka o iznosu tarifnih stavki za zajamčenu opskrbu plinom za krajnje kupce koji nisu kućanstvo za razdoblje od 1. siječnja 2027. do 31. ožujka 2027.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1812",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1813.md",
+          "naslov": "Odluka o iznosu tarifnih stavki za zajamčenu opskrbu električnom energijom",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1813",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1814.md",
+          "naslov": "Odluka Agencije za medije, klasa: 614-03/26-02/15, urbroj: 114-03/04-26-04 od 3. prosinca 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1814",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-143-1815.md",
+          "naslov": "Odluka o visini poreznih stopa godišnjeg poreza na dohodak na području Grada Oroslavja",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/143/1815",
+          "added_at": "2026-12-15T04:24:52+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 142/2026",
       "datum_objave": "2026-12-09",
