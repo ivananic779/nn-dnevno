@@ -1,7 +1,152 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-15T04:24:52+00:00",
+  "updated_at": "2026-12-16T03:29:19+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 145/2026",
+      "datum_objave": "2026-12-15",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-145-1823.md",
+          "naslov": "Državni proračun Republike Hrvatske za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1823",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1824.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Hrvatskih voda za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1824",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1825.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Hrvatskih cesta za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1825",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1826.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Fonda za zaštitu okoliša i energetsku učinkovitost za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1826",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1827.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Hrvatske agencije za osiguranje depozita za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1827",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1828.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Hrvatskog zavoda za zdravstveno osiguranje za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1828",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1829.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Centra za restrukturiranje i prodaju za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1829",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1830.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan Hrvatskih autocesta za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1830",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1831.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan HŽ Putničkog prijevoza za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1831",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1832.md",
+          "naslov": "Odluka o davanju suglasnosti na Financijski plan HŽ Infrastrukture za 2027. godinu i projekcije za 2028. i 2029. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1832",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1833.md",
+          "naslov": "Zakon o izvršavanju Državnog proračuna Republike Hrvatske za 2027. godinu",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1833",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-145-1834.md",
+          "naslov": "Pravilnik o mjerama zaštite od buke izvora na otvorenom prostoru",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/145/1834",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        }
+      ]
+    },
+    {
+      "nn_broj": "NN 144/2026",
+      "datum_objave": "2026-12-14",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-144-1816.md",
+          "naslov": "Odluka o dodjeli odlikovanja Velereda kralja Dmitra Zvonimira s lentom i Danicom Radimiru (Milan) Čačiću",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1816",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-144-1817.md",
+          "naslov": "Odluka o dodjeli odlikovanja Reda kneza Branimira s ogrlicom Stanku Kovaču (posmrtno)",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1817",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-144-1818.md",
+          "naslov": "Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1818",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-144-1819.md",
+          "naslov": "Uredba o izmjeni Uredbe o visini trošarine na energente i električnu energiju",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1819",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-144-1820.md",
+          "naslov": "Pravilnik o potporama za stjecanje prve stambene nekretnine",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1820",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-144-1821.md",
+          "naslov": "Odluka o stavljanju u službenu uporabu katastarskog operata katastra nekretnina za katastarsku općinu Kutnjak",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1821",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-144-1822.md",
+          "naslov": "Odluka Ustavnog suda Republike Hrvatske broj: U-IIIA-5461/2025 od 19. studenoga 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/144/1822",
+          "added_at": "2026-12-16T03:29:19+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 143/2026",
       "datum_objave": "2026-12-11",
