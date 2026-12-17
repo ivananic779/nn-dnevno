@@ -1,7 +1,69 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-16T03:29:19+00:00",
+  "updated_at": "2026-12-17T14:53:00+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 146/2026",
+      "datum_objave": "2026-12-16",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-146-1835.md",
+          "naslov": "Odluka o raspisivanju prijevremenih izbora za općinskog načelnika Općine Rešetari",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1835",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1836.md",
+          "naslov": "Rješenje o razrješenju potpredsjednika Vlade Republike Hrvatske i ministra poljoprivrede, šumarstva i ribarstva",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1836",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1837.md",
+          "naslov": "Odluka o objavi kamatne stope na zajmove između povezanih osoba",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1837",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1838.md",
+          "naslov": "Pravilnik o elektroničkoj komunikaciji u prekršajnom postupku",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1838",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1839.md",
+          "naslov": "Obvezatne upute broj LN I – redoslijed izbornih radnji i tijek rokova na prijevremenim izborima za općinskog načelnika Općine Rešetari",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1839",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1840.md",
+          "naslov": "Obvezatne upute broj LN II – obrasci za postupak kandidiranja i primjena obvezatnih uputa i obrazaca na prijevremenim izborima za općinskog načelnika Općine Rešetari",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1840",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1841.md",
+          "naslov": "Obvezatne upute broj LN III o imenovanju članova proširenih sastava izbornih povjerenstava za provedbu prijevremenih izbora za općinskog načelnika Općine Rešetari",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1841",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-146-1842.md",
+          "naslov": "Obvezatne upute broj LN IV o imenovanju članova biračkih odbora za provedbu prijevremenih izbora za općinskog načelnika Općine Rešetari",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/146/1842",
+          "added_at": "2026-12-17T14:53:00+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 145/2026",
       "datum_objave": "2026-12-15",
