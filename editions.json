@@ -1,7 +1,258 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-17T14:53:00+00:00",
+  "updated_at": "2026-12-21T17:33:05+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 147/2026",
+      "datum_objave": "2026-12-18",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-147-1843.md",
+          "naslov": "Odluka o razrješenju i izboru člana Odbora za zakonodavstvo Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1843",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1844.md",
+          "naslov": "Odluka o razrješenju članice i izboru člana Odbora za europske poslove Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1844",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1845.md",
+          "naslov": "Odluka o razrješenju i izboru člana Odbora za unutarnju politiku i nacionalnu sigurnost Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1845",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1846.md",
+          "naslov": "Odluka o razrješenju i izboru potpredsjednika, razrješenju člana i izboru članice Odbora za gospodarstvo Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1846",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1847.md",
+          "naslov": "Odluka o razrješenju članova i izboru članica Odbora za turizam Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1847",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1848.md",
+          "naslov": "Odluka o razrješenju člana i izboru članice Odbora za prostorno uređenje i graditeljstvo Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1848",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1849.md",
+          "naslov": "Odluka o izboru zamjenika člana i prestanku mandata zamjenice člana Izaslanstva Hrvatskoga sabora u Parlamentarnoj skupštini Vijeća Europe",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1849",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1850.md",
+          "naslov": "Odluka o razrješenju članice Odbora za financije i državni proračun Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1850",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1851.md",
+          "naslov": "Odluka o razrješenju člana Odbora za zaštitu okoliša i prirode Hrvatskoga sabora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1851",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1852.md",
+          "naslov": "Odluka o razrješenju članice Upravnog  vijeća Hrvatske agencije za nadzor financijskih usluga",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1852",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1853.md",
+          "naslov": "Odluka o imenovanju predsjednice Upravnog vijeća Hrvatske agencije za nadzor financijskih usluga",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1853",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1854.md",
+          "naslov": "Odluka o razrješenju člana Vijeća za građanski nadzor sigurnosno-obavještajnih agencija",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1854",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1855.md",
+          "naslov": "Odluka o proglašenju 2027. godine » Godinom obilježavanja 500. obljetnice zasjedanja Hrvatskoga sabora u Cetinu«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1855",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1856.md",
+          "naslov": "Odluka o proglašenju 2028. godine »Godinom sjećanja na Stjepana Radića«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1856",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1857.md",
+          "naslov": "Odluka o donošenju Nacionalnog plana za razvoj umjetne inteligencije za razdoblje do 2032. godine i pripadajućeg Akcijskog plana za razdoblje do 2028. godine",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1857",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1858.md",
+          "naslov": "Odluka o preraspodjeli sredstava planiranih u Državnom proračunu Republike Hrvatske za 2026. godinu radi osiguranja sredstava za uplatu doprinosa Republike Hrvatske Koaliciji za civilna skloništa u Ukrajini",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1858",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1859.md",
+          "naslov": "Odluka o iznosu državnih poticajnih sredstava za stambenu štednju prikupljenu u 2027. godini",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1859",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1860.md",
+          "naslov": "Odluka o preraspodjeli sredstava planiranih u Državnom proračunu Republike Hrvatske za 2026. godinu radi osiguranja sredstava za nabavu opreme za Opću bolnicu » Dr. Ivo Pedišić«",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1860",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1861.md",
+          "naslov": "Pravilnik o izmjeni Pravilnika o pretpostavkama i načinu izbora povjerenika metodom slučajnog odabira",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1861",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1862.md",
+          "naslov": "Rješenje kojim se Zavod za dječju kirurgiju, Klinike za kirurgiju Kliničkog bolničkog centra Zagreb određuje »Referentnim centrom Ministarstva zdravstva za neonatalnu kirurgiju«",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1862",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1863.md",
+          "naslov": "Rješenje kojim se Klinika za stomatologiju Kliničkog bolničkog centra Zagreb određuje »Referentnim centrom Ministarstva zdravstva za osteonekrozu čeljusti«",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1863",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1864.md",
+          "naslov": "Rješenje kojim se Klinika za unutarnje bolesti Kliničkog bolničkog centra Zagreb određuje Referentnim centrom Ministarstva zdravstva za upalne bolesti crijeva",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1864",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1865.md",
+          "naslov": "Rješenje kojim se Klinika za očne bolesti Kliničkog bolničkog centra Zagreb određuje »Referentnim centrom Ministarstva zdravstva za bolesti i kirurgiju orbite i adneksa oka«",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1865",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1866.md",
+          "naslov": "Rješenje kojim se Odjel za anesteziologiju, poslijeoperacijsko zbrinjavanje i intenzivnu medicinu u ginekologiji i porodništvu Zavoda za anesteziologiju, poslijeoperacijsko zbrinjavanje i intenzivnu medicinu u ginekologiji i porodništvu te uroloških, kardiokirurških, vaskularnih i torakalnih bolesnika Klinike za anesteziologiju, reanimatologiju, intenzivno liječenje i terapiju boli Kliničkog bolničkog centra Zagreb određuje referentnim centrom Ministarstva zdravstva za peripartalnu anesteziološku skrb trudnoća opterećenih srčanim komorbiditetima i rijetkim bolestima",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1866",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1867.md",
+          "naslov": "Indeks proizvođačkih cijena industrijskih proizvoda na domaćem tržištu u studenome 2026.",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1867",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1868.md",
+          "naslov": "Odluka o postupku procjenjivanja adekvatnosti internoga kapitala i interne likvidnosti kreditne institucije",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1868",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1869.md",
+          "naslov": "Odluka o izmjenama i dopunama Odluke o kontroli provjere autentičnosti i prikladnosti gotovog novca eura",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1869",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1870.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o arbitraži pri Stalnom arbitražnom sudištu Hrvatske gospodarske komore (Zagrebačka pravila)",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1870",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1871.md",
+          "naslov": "Odluka o financiranju Hrvatske gospodarske komore",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1871",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1872.md",
+          "naslov": "Odluka o uvjetima ostvarivanja dobrovoljnog članstva u Hrvatskoj gospodarskoj komori",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1872",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1873.md",
+          "naslov": "Odluka o troškovima u postupcima imenovanja člana ili članova vijeća za rješavanje sporova prema FIDIC uvjetima ugovora",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1873",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1874.md",
+          "naslov": "Odluka o izmjenama i dopunama Odluke o troškovima u postupcima arbitraže",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1874",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1875.md",
+          "naslov": "Statut o izmjenama i dopunama Statuta Hrvatske javnobilježničke komore",
+          "vrsta": "STATUT",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1875",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1876.md",
+          "naslov": "Odluka o izmjenama i dopunama Odluke o obveznom komorskom doprinosu za jedinstveni sustav organiziranosti obrta",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1876",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-147-1877.md",
+          "naslov": "Rješenje Ustavnog suda Republike Hrvatske broj: U-III-1741/2024 od 29. rujna 2026.",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/1877",
+          "added_at": "2026-12-21T17:33:05+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 146/2026",
       "datum_objave": "2026-12-16",
