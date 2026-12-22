@@ -1,7 +1,76 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-21T17:33:05+00:00",
+  "updated_at": "2026-12-22T15:33:45+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 148/2026",
+      "datum_objave": "2026-12-21",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-148-1878.md",
+          "naslov": "Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1878",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1879.md",
+          "naslov": "Uredba o izmjeni Uredbe o visini trošarine na energente i električnu energiju",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1879",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1880.md",
+          "naslov": "Pravilnik o obračunu i naplati naknade za korištenje voda",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1880",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1881.md",
+          "naslov": "Naputak o utvrđivanju sastava komunalnog otpada",
+          "vrsta": "NAPUTAK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1881",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1882.md",
+          "naslov": "Pravilnik o obveznom sadržaju i opremanju projekata građevina",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1882",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1883.md",
+          "naslov": "Pravilnik o kriterijima i načinu certificiranja tijela za izvansudsko rješavanje sporova",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1883",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1884.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o načinu i uvjetima obavljanja djelatnosti elektroničkih komunikacijskih mreža i usluga",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1884",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1885.md",
+          "naslov": "Odluka o visini poreznih stopa godišnjeg poreza na dohodak Grada Kutine",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1885",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-148-1886.md",
+          "naslov": "Odluka Ustavnog suda Republike Hrvatske broj: U-IIIA-5111/2025 od 19. studenoga 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/148/1886",
+          "added_at": "2026-12-22T15:33:45+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 147/2026",
       "datum_objave": "2026-12-18",
