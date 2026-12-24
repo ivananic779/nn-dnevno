@@ -1,7 +1,237 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-22T15:33:45+00:00",
+  "updated_at": "2026-12-24T15:32:03+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 149/2026",
+      "datum_objave": "2026-12-23",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-149-1887.md",
+          "naslov": "Zakon o hrvatskom investicijskom računu",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1887",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1888.md",
+          "naslov": "Zakon o tretmanu i smještaju osoba po punom izvršenju kazne zatvora",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1888",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1889.md",
+          "naslov": "Zakon o izmjenama i dopunama Kaznenog zakona",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1889",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1890.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o kaznenom postupku",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1890",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1891.md",
+          "naslov": "Zakon o dopunama Zakona o sudovima za mladež",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1891",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1892.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o izvršavanju kazne zatvora",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1892",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1893.md",
+          "naslov": "Zakon o izmjenama i dopuni Zakona o odgovornosti pravnih osoba za kaznena djela",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1893",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1894.md",
+          "naslov": "Zakon o izmjeni i dopunama Zakona o probaciji",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1894",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1895.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o hrvatskim braniteljima iz Domovinskog rata i članovima njihovih obitelji",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1895",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1896.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o vatrogastvu",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1896",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1897.md",
+          "naslov": "Zakon o izmjenama Zakona o kazalištima",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1897",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1898.md",
+          "naslov": "Zakon o izmjenama i dopuni Zakona o pravima iz mirovinskog osiguranja djelatnih vojnih osoba, policijskih službenika i ovlaštenih službenih osoba",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1898",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1899.md",
+          "naslov": "Zakon o izmjenama i dopuni Zakona o rodiljnim i roditeljskim potporama",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1899",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1900.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o protuminskom djelovanju",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1900",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1901.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o provedbi Uredbe (EU) 2023/1115 o stavljanju na raspolaganje na tržištu Unije i izvozu iz Unije određene robe i određenih proizvoda povezanih s deforestacijom i degradacijom šuma",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1901",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1902.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o fiskalnoj odgovornosti",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1902",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1903.md",
+          "naslov": "Zakon o izmjenama i dopunama Zakona o proračunu",
+          "vrsta": "ZAKON",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1903",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1904.md",
+          "naslov": "Pravilnik o izmjenama Pravilnika o naknadama za dežurstva sudaca, državnih odvjetnika i zamjenika državnih odvjetnika",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1904",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1905.md",
+          "naslov": "Metodologija ocjenjivanja učinkovitosti rada sudskih i državnoodvjetničkih savjetnika",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1905",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1906.md",
+          "naslov": "Indeks potrošačkih cijena u studenome 2026.",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1906",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1907.md",
+          "naslov": "Odluka o stopi zaštitnog sloja za sistemski rizik",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1907",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1908.md",
+          "naslov": "Odluka o obvezi dostavljanja podataka o platnim instrumentima nerezidentnih izdavatelja i agregiranim transakcijama na temelju tih instrumenata",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1908",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1909.md",
+          "naslov": "Izmjene i dopune Metodologije utvrđivanja iznosa tarifnih stavki za skladištenje plina",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1909",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1910.md",
+          "naslov": "Pravilnik o izračunu, visini i naplati naknada koje se plaćaju Hrvatskoj agenciji za nadzor financijskih usluga za 2027. godinu",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1910",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1911.md",
+          "naslov": "Pravilnik o izmjenama Pravilnika o strukturi i sadržaju te načinu i rokovima dostave financijskih i dodatnih izvještaja leasing društava",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1911",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1912.md",
+          "naslov": "Pravilnik o izmjenama Pravilnika o financijskim i dodatnim izvještajima te kontnom planu faktoring društava",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1912",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1913.md",
+          "naslov": "Pravilnik o izmjenama Pravilnika o strukturi i sadržaju financijskih i dodatnih izvještaja mirovinskog osiguravajućeg društva",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1913",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1914.md",
+          "naslov": "Pravilnik o izmjenama Pravilnika o vođenju računovodstva društva za dokup mirovine",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1914",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1915.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o statističkim standardima osiguranja",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1915",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1916.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o vrsti i visini naknada Hrvatske agencije za nadzor financijskih usluga",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1916",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1917.md",
+          "naslov": "Odluka o najvišem postotku naknade depozitaru za 2027. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1917",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-149-1918.md",
+          "naslov": "Odluka o zatvaranju za promet postojećih željezničko-cestovnih prijelaza",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/149/1918",
+          "added_at": "2026-12-24T15:32:03+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 148/2026",
       "datum_objave": "2026-12-21",
