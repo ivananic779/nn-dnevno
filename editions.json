@@ -1,7 +1,195 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-24T15:32:03+00:00",
+  "updated_at": "2026-12-28T18:36:25+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 150/2026",
+      "datum_objave": "2026-12-24",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-150-1919.md",
+          "naslov": "Odluka o dodjeli odlikovanja Reda Nikole Šubića Zrinskog, za junački čin u Domovinskom ratu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1919",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1920.md",
+          "naslov": "Odluka o dodjeli odlikovanja Reda bana Jelačića, za iznimno uspješno zapovijedanje postrojbama Oružanih snaga Republike Hrvatske te za osobite zasluge u njihovom ustroju",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1920",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1921.md",
+          "naslov": "Odluka o dodjeli odlikovanja Reda hrvatskog križa, za teško ranjavanje u Domovinskom ratu Stjepanu (Josip) Belaviću",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1921",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1922.md",
+          "naslov": "Odluka o dodjeli odlikovanja Reda hrvatskog trolista, za osobite zasluge za Republiku Hrvatsku stečene u ratu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1922",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1923.md",
+          "naslov": "Odluka o dodjeli odlikovanja Reda hrvatskog pletera, za osobiti doprinos razvitku i ugledu Republike Hrvatske i dobrobiti njezinih građana",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1923",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1924.md",
+          "naslov": "Odluka o dodjeli odlikovanja Spomenica domovinskog rata, za sudjelovanje u Domovinskom ratu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1924",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1925.md",
+          "naslov": "Odluka o dodjeli odlikovanja Spomenica domovinske zahvalnosti, za časnu i uzornu službu Anti (Ante) Zecu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1925",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1926.md",
+          "naslov": "Odluka o doprinosu Republike Hrvatske za realizaciju projekta unaprjeđenja infrastrukture za opskrbu pitkom vodom na području Županije Zapadnohercegovačke u Federaciji Bosne i Hercegovine, u Bosni i Hercegovini",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1926",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1927.md",
+          "naslov": "Odluka o donošenju Akcijskog plana za razvoj nuklearne energije u civilne svrhe u Republici Hrvatskoj",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1927",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1928.md",
+          "naslov": "Odluka o izmjeni Odluke o osnivanju Radne skupine za strateško usmjeravanje  i pripremu stajališta Republike Hrvatske za pregovore o Višegodišnjem financijskom okviru Europske unije za razdoblje nakon 2027.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1928",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1929.md",
+          "naslov": "Odluka o izmjeni Odluke o imenovanju Vijeća za upravljanje razvojem turizma",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1929",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1930.md",
+          "naslov": "Rješenje o razrješenju državnog tajnika u Ministarstvu demografije i useljeništva",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1930",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1931.md",
+          "naslov": "Rješenje o razrješenju člana Međuresornog povjerenstva za praćenje i analizu stanja izvoza u Sjedinjene Američke Države",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1931",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1932.md",
+          "naslov": "Rješenje o razrješenju člana Nadzornog odbora Hrvatske banke za obnovu i razvitak",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1932",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1933.md",
+          "naslov": "Rješenje o razrješenju predsjednika i članice i imenovanju članice Upravnog vijeća Agencije za plaćanja u poljoprivredi, ribarstvu i ruralnom razvoju",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1933",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1934.md",
+          "naslov": "Rješenje o razrješenju i imenovanju članice Odbora za novčanu naknadu žrtvama kaznenih djela",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1934",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1935.md",
+          "naslov": "Rješenje o imenovanju državne tajnice u Ministarstvu vanjskih i europskih poslova",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1935",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1936.md",
+          "naslov": "Odluka o udjelu sredstava fiskalnog izravnanja za pojedinu općinu, grad i županiju u ukupnim sredstvima fiskalnog izravnanja s iznosom sredstava fiskalnog izravnanja za 2027. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1936",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1937.md",
+          "naslov": "Odluka o najnižem dnevnom iznosu plaće sezonskog radnika u poljoprivredi za 2027. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1937",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1938.md",
+          "naslov": "Rješenje kojim se Klinika za neurologiju Kliničkog bolničkog centra Zagreb određuje Referentnim centrom Ministarstva zdravstva za poremećaje autonomnog živčanog sustava",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1938",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1939.md",
+          "naslov": "Rješenje kojim se Klinika za bolesti srca i krvnih žila Kliničkog bolničkog centra Zagreb određuje Referentnim centrom Ministarstva zdravstva za akutno i intenzivno liječenje srčanih bolesnika",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1939",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1940.md",
+          "naslov": "Rješenje kojim se Zavod za tumore probavnih organa Klinike za onkologiju Kliničkog bolničkog centra Zagreb određuje Referentnim centrom Ministarstva zdravstva za sustavno liječenje hepatobilijarnih tumora",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1940",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1941.md",
+          "naslov": "Rješenje kojim se Klinika za stomatologiju Kliničkog bolničkog centra Zagreb određuje Referentnim centrom Ministarstva zdravstva za temporomandibularne poremećaje",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1941",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1942.md",
+          "naslov": "Pravilnik o mjerilima i načinu korištenja nenamjenskih donacija i vlastitih prihoda Državnog zavoda za statistiku",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1942",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1943.md",
+          "naslov": "Kamatna stopa Europske središnje banke na glavne operacije refinanciranja",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1943",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-150-1944.md",
+          "naslov": "Odluka Ustavnog suda Republike Hrvatske broj: U-IIIA-871/2025 od 19. studenoga 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/150/1944",
+          "added_at": "2026-12-28T18:36:25+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 149/2026",
       "datum_objave": "2026-12-23",
