@@ -1,7 +1,111 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-28T18:36:25+00:00",
+  "updated_at": "2026-12-29T16:14:45+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 151/2026",
+      "datum_objave": "2026-12-28",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-151-1945.md",
+          "naslov": "Uredba o utvrđivanju najviših maloprodajnih cijena naftnih derivata",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1945",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1946.md",
+          "naslov": "Uredba o izmjeni Uredbe o visini trošarine na energente i električnu energiju",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1946",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1947.md",
+          "naslov": "Odluka o raspisivanju prijevremenih izbora za općinskog načelnika Općine Nova Kapela",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1947",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1948.md",
+          "naslov": "Rješenje o imenovanju povjerenika Vlade Republike Hrvatske za obavljanje poslova iz nadležnosti općinskog načelnika Općine Nova Kapela",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1948",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1949.md",
+          "naslov": "Obvezatne upute broj LN I - redoslijed izbornih radnji i tijek rokova na prijevremenim izborima za općinskog načelnika Općine Nova Kapela",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1949",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1950.md",
+          "naslov": "Obvezatne upute broj LN II - obrasci za postupak kandidiranja i primjena obvezatnih uputa i obrazaca na prijevremenim izborima za općinskog načelnika Općine Nova Kapela",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1950",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1951.md",
+          "naslov": "Obvezatne upute broj LN III o imenovanju članova proširenih sastava izbornih povjerenstava za provedbu prijevremenih izbora za općinskog načelnika Općine Nova Kapela",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1951",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1952.md",
+          "naslov": "Obvezatne upute broj LN IV o imenovanju članova biračkih odbora za provedbu prijevremenih izbora za općinskog načelnika Općine Nova Kapela",
+          "vrsta": "UPUTA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1952",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1953.md",
+          "naslov": "Odluka o efektivnoj kamatnoj stopi",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1953",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1954.md",
+          "naslov": "Odluka o sadržaju i obliku informacija koje se daju potrošaču prije ugovaranja kredita ili depozita",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1954",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1955.md",
+          "naslov": "Odluka o uvjetima pružanja usluga potrošačkoga i stambenoga potrošačkoga kreditiranja i kreditnog posredovanja te podnošenju zahtjeva za izdavanje odobrenja za pružanje usluga",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1955",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1956.md",
+          "naslov": "Odluka o registru vjerovnika i kreditnih posrednika",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1956",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1957.md",
+          "naslov": "Odluka o visini poreznih stopa godišnjeg poreza na dohodak na području Općine Zemunik Donji",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1957",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-151-1958.md",
+          "naslov": "Odluka i Rješenje Ustavnog suda Republike Hrvatske broj: U-IIIA-3015/2026 od 19. studenoga 2026.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/151/1958",
+          "added_at": "2026-12-29T16:14:45+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 150/2026",
       "datum_objave": "2026-12-24",
