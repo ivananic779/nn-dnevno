@@ -1,7 +1,188 @@
 {
   "since": "2026-01-01",
-  "updated_at": "2026-12-29T16:14:45+00:00",
+  "updated_at": "2026-12-31T16:01:54+00:00",
   "editions": [
+    {
+      "nn_broj": "NN 152/2026",
+      "datum_objave": "2026-12-30",
+      "documents": [
+        {
+          "file": "zakoni/2026/NN-152-1959.md",
+          "naslov": "Uredba o udjelu u neto isporučenoj električnoj energiji povlaštenih proizvođača koji su opskrbljivači električne energije dužni preuzeti od operatora tržišta električne energije za 2027. godinu",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1959",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1960.md",
+          "naslov": "Uredba o izmjeni Uredbe o izboru i imenovanju članova nadzornih i upravnih organa pravnih osoba u vlasništvu Republike Hrvatske",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1960",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1961.md",
+          "naslov": "Uredba o izmjenama i dopunama Uredbe o naknadi gospodarenja otpadom i povratnoj naknadi",
+          "vrsta": "UREDBA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1961",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1962.md",
+          "naslov": "Odluka o visini jednokratne novčane potpore za novorođeno dijete za 2027. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1962",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1963.md",
+          "naslov": "Odluka o izmjenama Odluke o subvencioniranju dijela krajnje cijene opskrbe plinom za krajnje kupce kategorije kućanstvo",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1963",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1964.md",
+          "naslov": "Odluka o izmjenama Odluke o uvođenju Kulturne iskaznice",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1964",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1965.md",
+          "naslov": "Zaključak o podržavanju donošenja Mjera aktivne politike zapošljavanja za 2027. godinu iz nadležnosti Hrvatskog zavoda za zapošljavanje",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1965",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1966.md",
+          "naslov": "Rješenje o imenovanju predstavnika Republike Hrvatske u Glavnoj skupštini društva Zrakoplovno-tehnički centar d.d.",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1966",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1967.md",
+          "naslov": "Pravilnik o izmjeni i dopuni Pravilnika o obrascima u ovršnom postupku, načinu elektroničke komunikacije između sudionika i načinu dodjele predmeta u rad javnom bilježniku",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1967",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1968.md",
+          "naslov": "Odluka o visini izuzetih novčanih sredstava od ovrhe za 2027. godinu",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1968",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1969.md",
+          "naslov": "Obavijest o izmjeni Specifikacije proizvoda »Ulje hvarske levande« – zaštićena oznaka izvornosti",
+          "vrsta": "OSTALO",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1969",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1970.md",
+          "naslov": "Odluka o povećanju prosječne najamnine",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1970",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1971.md",
+          "naslov": "Odluka o imenovanju Vijeća Ustavnog suda Republike Hrvatske",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1971",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1972.md",
+          "naslov": "Odluka o iznosu tarifnih stavki za distribuciju plina",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1972",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1973.md",
+          "naslov": "Odluka o iznosu tarifnih stavki za javnu uslugu opskrbe plinom za razdoblje od 1. siječnja do 30. rujna 2027.",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1973",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1974.md",
+          "naslov": "Odluka o cjeniku nestandardnih usluga operatora distribucijskog sustava",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1974",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1975.md",
+          "naslov": "Odluka o cjeniku nestandardnih usluga opskrbljivača plinom u obvezi javne usluge",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1975",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1976.md",
+          "naslov": "Odluka o izmjeni Odluke o naknadi za priključenje na plinski distribucijski ili transportni sustav i za povećanje priključnog kapaciteta",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1976",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1977.md",
+          "naslov": "Pravilnik o izmjenama i dopunama Pravilnika o svjetlovodnim distribucijskim mrežama",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1977",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1978.md",
+          "naslov": "Pravilnik o zahtjevima znanja i stručnosti osoblja vjerovnika u potrošačkom kreditiranju te načinu njihova ispunjavanja",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1978",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1979.md",
+          "naslov": "Pravilnik o metodologiji, načinu izračuna, pretpostavkama i elementima za izračun efektivne kamatne stope",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1979",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1980.md",
+          "naslov": "Pravilnik o sadržaju, obliku, načinu i postupku pružanja informacija potrošaču prije sklapanja ugovora o potrošačkom kreditu",
+          "vrsta": "PRAVILNIK",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1980",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1981.md",
+          "naslov": "Odluka o izmjenama Odluke o osnovama za sklapanje ugovora o provođenju zdravstvene zaštite iz obveznog zdravstvenog osiguranja",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1981",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1982.md",
+          "naslov": "Odluka o izmjenama Odluke o osnovama za sklapanje ugovora o provođenju specifične zdravstvene zaštite",
+          "vrsta": "ODLUKA",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1982",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        },
+        {
+          "file": "zakoni/2026/NN-152-1983.md",
+          "naslov": "Rješenje Ustavnog suda Republike Hrvatske broj: U-I-3330/2026 od 21. prosinca 2026.",
+          "vrsta": "RJEŠENJE",
+          "eli": "https://narodne-novine.nn.hr/eli/sluzbeni/2026/152/1983",
+          "added_at": "2026-12-31T16:01:54+00:00"
+        }
+      ]
+    },
     {
       "nn_broj": "NN 151/2026",
       "datum_objave": "2026-12-28",
